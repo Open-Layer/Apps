@@ -43,4 +43,37 @@ jobs:
           java-version: "17"
       - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
       - run: ./gradlew --continue ${{ matrix.tasks }}
+  ios:
+    runs-on: macos-26
+    timeout-minutes: 30
+    env:
+      # The Xcode of docs/adr/0001-scope-stack-and-layout.md, and not the default one of the runner.
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
+    defaults:
+      run:
+        working-directory: apps/ios
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build for the simulator
+        run: >-
+          xcodebuild build
+          -project HolaMundo.xcodeproj
+          -scheme HolaMundo
+          -configuration Debug
+          -destination 'generic/platform=iOS Simulator'
+          -derivedDataPath build/DerivedData
+          CODE_SIGNING_ALLOWED=NO
+      # The release workflow signs the archive in a separate job. See docs/adr/0002-distribution-signing-and-release.md.
+      - name: Archive without signature
+        run: >-
+          xcodebuild archive
+          -project HolaMundo.xcodeproj
+          -scheme HolaMundo
+          -configuration Release
+          -destination 'generic/platform=iOS'
+          -archivePath build/HolaMundo.xcarchive
+          -derivedDataPath build/DerivedData
+          CODE_SIGNING_ALLOWED=NO
   # Update reusable workflow pins only after reviewing the corporate changes.

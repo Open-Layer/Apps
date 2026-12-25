@@ -1,0 +1,4 @@
+// The version of the app, and the build number that grows by one in each upload.
+// App Store Connect does not accept the same build number twice. See docs/adr/0002-distribution-signing-and-release.md.
+MARKETING_VERSION = 1.0.0
+CURRENT_PROJECT_VERSION = 1

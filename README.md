@@ -2,7 +2,7 @@
 
 Hello world apps for Android and iOS that exercise the complete delivery process, from GitHub Actions to Google Play and the App Store.
 
-> **Status:** the Android app builds. The iOS app and the release workflow do not exist yet.
+> **Status:** both apps build. The release workflow does not exist yet.
 
 ## What it is
 
@@ -30,12 +30,26 @@ cd apps/android
 
 The debug build has the identifier `net.grupoefe.holamundo.debug`, so it can be on a phone together with the version of Google Play.
 
+### iOS
+
+You need a Mac with Xcode 26.3. The project is in `apps/ios/`. Open `HolaMundo.xcodeproj` in Xcode and run it in a simulator, or build it in the terminal:
+
+```bash
+cd apps/ios
+```
+
+```bash
+xcodebuild build -project HolaMundo.xcodeproj -scheme HolaMundo -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO
+```
+
+The project has no development team. To run the app on a real iPhone, choose your team in Xcode and do not commit that change.
+
 ## Repository
 
 | Folder | Content |
 |---|---|
 | `apps/android/` | The Android app, with Kotlin and Jetpack Compose. |
-| `apps/ios/` | The iOS app, with Swift and SwiftUI. Not created yet. |
+| `apps/ios/` | The iOS app, with Swift and SwiftUI. |
 | `docs/` | The [documentation](docs/README.md) and the [architecture decisions](docs/adr/README.md). |
 
 ## Contributing

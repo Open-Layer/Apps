@@ -54,13 +54,23 @@ Kotlin with Jetpack Compose for Android, and Swift with
 SwiftUI for iOS, without libraries other than the ones of
 Android and Apple.
 
-The Android app is in apps/android. The iOS app will be
-in apps/ios, and the documentation is in docs.
+The Android app is in apps/android, the iOS app in
+apps/ios and the documentation in docs.
 
 Before opening a pull request that changes the Android
 app, run `./gradlew check assembleDebug assembleRelease
 bundleRelease` in apps/android. It needs JDK 17 and the
 Android SDK platform 37.0.
+
+If it changes the iOS app, run in apps/ios the two
+`xcodebuild` commands of the job `ios` in
+.github/workflows/ci.yml. They build the app for the
+simulator and archive it without signature, and they
+need Xcode 26.3.
+
+Do not add a development team or a signing identity to
+the Xcode project. The release workflow will sign the
+app.
 
 Read docs/adr/README.md before changing code. Record new
 decisions there.
@@ -68,8 +78,8 @@ decisions there.
 ## Current Status
 
 The scope, the technology stack and the release process
-are approved and recorded. The Android app exists. The
-iOS app and the release workflow do not exist yet.
+are approved and recorded. The two apps exist. The
+release workflow does not exist yet.
 
 The license remains pending.
 
