@@ -11,7 +11,7 @@ The [website](../apps/website/README.md) and the [web app](../apps/web/README.md
 | Website | `https://open-layer.github.io/Apps/` |
 | Web app | `https://open-layer.github.io/Apps/app/` |
 
-The first run of the workflow in `main` publishes them for the first time. Until then, these addresses answer "not found", and nobody has verified these steps.
+The workflow published them for the first time on 2026-12-25, and all their pages and files answered.
 
 The [Pages workflow](../.github/workflows/pages.yml) checks and builds both, puts the web app in the folder `app` of the website, and publishes the result. It runs when `apps/website/`, `apps/web/` or the workflow itself changes in `main`. A maintainer can also start it by hand, in the Actions tab of GitHub or with this command:
 
