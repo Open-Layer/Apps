@@ -2,7 +2,7 @@
 
 The answers for the forms of App Store Connect, for version 1.0.0. A maintainer has to read them, send them from the account of Grupo EFE, S.A., and be responsible for them. They are written in English because the reviewers of Apple read them.
 
-The rules were read on 2026-12-24. Apple changes them, and the forms can use other words. If a question is not here, answer it with what the [privacy policy](../privacy-policy.md) says, and add it to this document.
+The rules were read on 2026-12-24. Apple changes them, and the forms can use other words. If a question is not here, answer it with what the [privacy policy](../../apps/website/src/legal/privacy.en.md) says, and add it to this document.
 
 TestFlight needs none of these answers for the internal testers, who are users of the team in App Store Connect. The answers are for the testers from outside the team and for the App Store, which [ADR 0002](../adr/0002-distribution-signing-and-release.md) does not have as a goal.
 
@@ -10,6 +10,7 @@ TestFlight needs none of these answers for the internal testers, who are users o
 
 - [ ] A build of the [Release workflow](../releases.md#make-a-signed-version), which TestFlight already shows.
 - [ ] The app works on a real iPhone, from TestFlight.
+- [ ] The [website](../../deploy/README.md#website-and-web-app) is online, with the privacy policy and the page of support.
 - [ ] Every answer of this document is still true for the version that you send.
 
 ## App information
@@ -36,7 +37,7 @@ Answer "None" or "No" to every question. The app has nothing of the [categories 
 
 | Question | Answer | Reason |
 |---|---|---|
-| Privacy Policy URL | `https://github.com/Open-Layer/Apps/blob/main/docs/privacy-policy.md` | Apple asks for it also when the app collects nothing. |
+| Privacy Policy URL | The one of each language, in [the addresses](README.md#addresses) | Apple asks for it also when the app collects nothing. |
 | Do you or your third-party partners collect data from this app? | No, we do not collect data from this app | The app does not connect to the internet, and it stores nothing. |
 
 The form ends there. The page of the app will say "Data Not Collected".
@@ -47,8 +48,7 @@ The form ends there. The page of the app will say "Data Not Collected".
 |---|---|
 | Screenshots | The ones of [the images](README.md#images) |
 | Promotional text, description and keywords | The ones of [the texts](README.md#texts) |
-| Support URL | `https://github.com/Open-Layer/Apps/issues` |
-| Marketing URL | `https://github.com/Open-Layer/Apps` |
+| Support URL and Marketing URL | The ones of each language, in [the addresses](README.md#addresses) |
 | Version | 1.0.0 |
 | Copyright | `2026 Grupo EFE, S.A.` |
 | Build | The one that the Release workflow uploaded |

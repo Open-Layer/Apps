@@ -15,6 +15,6 @@ Hola Mundo asks for no permissions and does not connect to the internet. It has 
 
 It needs iOS 17 or later. The code is public.
 
-Code: https://github.com/Open-Layer/Apps
+Website: https://open-layer.github.io/Apps/
 
 Grupo EFE, S.A. publishes this app.

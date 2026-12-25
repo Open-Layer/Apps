@@ -2,7 +2,7 @@
 
 The answers for the forms of Play Console, for version 1.0.0. A maintainer has to read them, send them from the account of Grupo EFE, S.A., and be responsible for them. They are written in English because the reviewers of Google read them.
 
-The rules were read on 2026-12-24. Google changes them, and the forms can use other words. If a question is not here, answer it with what the [privacy policy](../privacy-policy.md) says, and add it to this document.
+The rules were read on 2026-12-24. Google changes them, and the forms can use other words. If a question is not here, answer it with what the [privacy policy](../../apps/website/src/legal/privacy.en.md) says, and add it to this document.
 
 The internal testing track needs none of these answers: Google lets a maintainer start an internal test before the app is set up, and does not ask for the Data safety form while the app is only in that track. The answers are for the other tracks and for production, which [ADR 0002](../adr/0002-distribution-signing-and-release.md) does not have as a goal.
 
@@ -10,6 +10,7 @@ The internal testing track needs none of these answers: Google lets a maintainer
 
 - [ ] A signed bundle, from the [Release workflow](../releases.md#make-a-signed-version).
 - [ ] The app works on a real phone, from the internal testing track.
+- [ ] The [website](../../deploy/README.md#website-and-web-app) is online, with the privacy policy.
 - [ ] Every answer of this document is still true for the version that you send.
 
 ## Store settings
@@ -22,13 +23,13 @@ The internal testing track needs none of these answers: Google lets a maintainer
 | Price | Free |
 | Languages | Spanish (Latin America) by default, and English (United States) |
 | Email | An address that the maintainer chooses. Anyone can see it, so it does not go in this repository. |
-| Website | `https://github.com/Open-Layer/Apps` |
+| Website | `https://open-layer.github.io/Apps/es/` |
 
 ## App content
 
 | Declaration | Answer | Reason |
 |---|---|---|
-| Privacy policy | `https://github.com/Open-Layer/Apps/blob/main/docs/privacy-policy.md` | It is public, and it names the app and Grupo EFE, S.A. |
+| Privacy policy | `https://open-layer.github.io/Apps/es/privacy/` | It is public, and it names the app and Grupo EFE, S.A. It has a link to the page in English. |
 | Ads | No | There are no ads or libraries of ads. |
 | Advertising ID | No | The app does not have the permission `AD_ID`. |
 | Sign-in details | All the functions are available without special access | There are no accounts. Add the [instructions for the reviewer](#instructions-for-the-reviewer) if the form lets you. |

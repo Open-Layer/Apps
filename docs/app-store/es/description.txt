@@ -15,6 +15,6 @@ Hola Mundo no pide ningún permiso y no se conecta a internet. No tiene cuentas,
 
 Necesita iOS 17 o posterior. El código es público.
 
-Código: https://github.com/Open-Layer/Apps
+Sitio web: https://open-layer.github.io/Apps/es/
 
 Grupo EFE, S.A. publica esta app.

@@ -1,0 +1,66 @@
+---
+import '../styles.css';
+import Logo from '../components/Logo.astro';
+import { paths, texts, webApp, type Language, type Page } from '../i18n';
+
+interface Props {
+  language: Language;
+  page: Page;
+  title: string;
+  description: string;
+}
+
+const { language, page, title, description } = Astro.props;
+const t = texts[language];
+const other: Language = language === 'en' ? 'es' : 'en';
+const address = (path: string) => new URL(path, Astro.site).href;
+const file = (name: string) => `${import.meta.env.BASE_URL}${name}`;
+const { footer } = t;
+
+// It blocks every script, and the styles and images of other places, also if a proxy adds them.
+// `npm run dev` needs scripts and styles inside the page.
+const security = "default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'";
+---
+
+<!doctype html>
+<html lang={language}>
+  <head>
+    <meta charset="utf-8" />
+    {import.meta.env.PROD && <meta http-equiv="Content-Security-Policy" content={security} />}
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="referrer" content="no-referrer" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={address(paths[page][language])} />
+    <link rel="alternate" hreflang="en" href={address(paths[page].en)} />
+    <link rel="alternate" hreflang="es" href={address(paths[page].es)} />
+    <link rel="alternate" hreflang="x-default" href={address(paths[page].en)} />
+    <link rel="icon" href={file('favicon.svg')} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={file('apple-touch-icon.png')} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Hola Mundo" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={address(paths[page][language])} />
+  </head>
+  <body>
+    <a class="skip" href="#content">{t.skip}</a>
+    <header class="top wrap">
+      <a class="brand" href={paths.home[language]} aria-label={t.home}><Logo />Hola Mundo</a>
+      <a class="language" href={paths[page][other]} lang={other} hreflang={other}>{t.otherLanguage}</a>
+    </header>
+    <main id="content"><slot /></main>
+    <footer class="bottom">
+      <div class="wrap">
+        <p>{footer.publisher}</p>
+        <nav aria-label={footer.label}>
+          <a href={webApp}>{footer.webApp}</a>
+          <a href={paths.support[language]}>{t.support.title}</a>
+          <a href={paths.privacy[language]}>{t.privacy.title}</a>
+          <a href={footer.code.url}>{footer.code.text}</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

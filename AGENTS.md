@@ -13,7 +13,9 @@ Report any inability to access these documents.
 
 Apps exercises the complete delivery process of a mobile
 app, from the source code to Google Play and the App
-Store, with a hello world app for Android and iOS.
+Store, with a hello world app for Android and iOS. It
+also has a web app and a website, which GitHub Pages
+publishes.
 
 ## Approved Scope
 
@@ -57,10 +59,12 @@ docs/adr/0003-website-web-app-and-hosting.md.
 
 Kotlin with Jetpack Compose for Android, and Swift with
 SwiftUI for iOS, without libraries other than the ones of
-Android and Apple.
+Android and Apple. React with Vite and TypeScript for the
+web app, and Astro for the website.
 
 The Android app is in apps/android, the iOS app in
-apps/ios and the documentation in docs.
+apps/ios, the web app in apps/web, the website in
+apps/website and the documentation in docs.
 
 Before opening a pull request that changes the Android
 app, run `./gradlew check assembleDebug assembleRelease
@@ -76,6 +80,13 @@ need Xcode 26.3.
 Do not add a development team or a signing identity to
 the Xcode project. The release workflow signs the app.
 
+If it changes the web app or the website, run `npm run
+check` and `npm run build` in its folder. CI uses Node.js
+24. A change of apps/web or apps/website in main is
+published at once, so the pull request is the only
+review. Their addresses start with /Apps/: read the
+README of each folder before adding a link or a file.
+
 .github/workflows/release.yml builds, signs and uploads
 the versions, with the scripts of apps/android/scripts
 and apps/ios/scripts. Only a maintainer starts it and
@@ -86,8 +97,8 @@ approves it. If you change a script that signs, run the
 The icon is in docs/brand, and the texts, the images and
 the answers for the stores in docs/play-store and
 docs/app-store. If an app changes what it does or how it
-looks, update them and docs/privacy-policy.md in the same
-pull request.
+looks, update them and the privacy policy of
+apps/website/src/legal in the same pull request.
 
 Read docs/adr/README.md before changing code. Record new
 decisions there.
@@ -99,8 +110,8 @@ are approved and recorded. The two apps and the release
 workflow exist. No version is signed with the real keys
 or in the stores yet.
 
-The website and the web app are approved, and they do
-not exist yet.
+The web app and the website exist, and GitHub Pages
+publishes them from main.
 
 The license remains pending.
 

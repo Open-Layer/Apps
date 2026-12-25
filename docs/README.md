@@ -9,7 +9,8 @@ This directory contains project-specific documentation.
 - [Brand](brand/README.md)
 - [Google Play](play-store/README.md)
 - [App Store](app-store/README.md)
-- [Privacy policy of the apps](privacy-policy.md)
+- [Web app](../apps/web/README.md)
+- [Website](../apps/website/README.md), with the [privacy policy](../apps/website/src/legal/privacy.en.md) of the apps
 - [Deployment and operations](../deploy/README.md)
 - [Agent instructions](../AGENTS.md)
 - [Organization contribution standards](https://github.com/Open-Layer/.github/blob/main/CONTRIBUTING.md)
