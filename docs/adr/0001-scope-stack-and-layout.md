@@ -1,6 +1,6 @@
 # 0001 — Scope, technology stack and repository layout
 
-- Status: Accepted
+- Status: Accepted, partly superseded by [ADR 0003](0003-website-web-app-and-hosting.md)
 - Date: 2026-12-24
 - Related issue: [#4](https://github.com/Open-Layer/Apps/issues/4)
 
@@ -65,4 +65,4 @@ The root only has the files that GitHub, the editors and the agents look for the
 
 ## Supersedes / Superseded by
 
-None.
+[ADR 0003](0003-website-web-app-and-hosting.md) adds a website and a web app to the scope, with their tools.

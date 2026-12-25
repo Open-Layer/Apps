@@ -44,5 +44,6 @@ Link related ADRs when applicable.
 
 | ADR | Decision | Status |
 |---|---|---|
-| [0001](0001-scope-stack-and-layout.md) | Scope, technology stack and repository layout | Accepted |
+| [0001](0001-scope-stack-and-layout.md) | Scope, technology stack and repository layout | Accepted, partly superseded by 0003 |
 | [0002](0002-distribution-signing-and-release.md) | Distribution, signing and release process | Accepted |
+| [0003](0003-website-web-app-and-hosting.md) | Website, web app and their hosting | Accepted |
