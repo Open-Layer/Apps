@@ -107,8 +107,10 @@ decisions there.
 
 The scope, the technology stack and the release process
 are approved and recorded. The two apps and the release
-workflow exist. No version is signed with the real keys
-or in the stores yet.
+workflow exist. A test run of the workflow signed the
+Android app with the real upload key. The iOS app is not
+signed with its certificate yet, and no version is in the
+stores.
 
 The web app and the website exist, and GitHub Pages
 publishes them from main.

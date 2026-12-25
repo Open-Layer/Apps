@@ -2,7 +2,7 @@
 
 Hello world apps for Android, iOS and the web that exercise the complete delivery process, from GitHub Actions to Google Play, the App Store and GitHub Pages.
 
-> **Status:** the three apps and the website build. A workflow can sign and upload the apps of Android and iOS, and another one publishes the web app and the website. No version is in the stores yet.
+> **Status:** the three apps and the website build. A workflow can sign and upload the apps of Android and iOS, and another one publishes the web app and the website, which are online. No version is in the stores yet.
 
 ## What it is
 

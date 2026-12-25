@@ -11,7 +11,7 @@ Google signs again what the testers install, with a key that only Google has. Ap
 
 Only a maintainer creates and keeps these secrets. Never put a key, a certificate, a profile or a password in the repository, an issue, a message or a conversation with an AI assistant.
 
-The steps of the stores come from their documentation, read on 2026-12-24. Nobody has tried them with this project until its first version is in the stores.
+The steps of the stores come from their documentation, read on 2026-12-24. Nobody has tried them with this project until its first version is in the stores. The workflow signed the Android app with the real upload key for the first time on 2026-12-25.
 
 ## What you need
 

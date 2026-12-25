@@ -55,13 +55,15 @@ Choose the category for utilities and other apps.
 
 | Question | Answer | Reason |
 |---|---|---|
-| Does the app collect or share data? | No | The app has no permissions, so it cannot connect to the internet, and it stores nothing. |
+| Does the app collect or share data? | No | The app does not have the permission to use the internet, and it stores nothing. |
 
 The form ends there. The page of the app will say that it collects and shares no data.
 
 ### Permissions
 
-The app has none, so Google asks for no declaration about them.
+The app asks for no permission of Android, so Google asks for no declaration about them.
+
+Its bundle has one permission of its own, `net.grupoefe.holamundo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`. The AndroidX library adds it to every app that uses it. It gives access to nothing of the phone, and the user does not see it.
 
 ### Instructions for the reviewer
 
