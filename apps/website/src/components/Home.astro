@@ -1,0 +1,48 @@
+---
+import dark from '../assets/screen-dark.png';
+import light from '../assets/screen-light.png';
+import Base from '../layouts/Base.astro';
+import { paths, texts, webApp, type Language } from '../i18n';
+
+interface Props {
+  language: Language;
+}
+
+const { language } = Astro.props;
+const t = texts[language];
+---
+
+<Base language={language} page="home" title={t.title} description={t.description}>
+  <section class="hero wrap">
+    <div class="pitch">
+      <h1>{t.hero.title}</h1>
+      <p class="lede">{t.hero.lede}</p>
+      <div class="actions">
+        <a class="button" href={webApp}>{t.hero.open}</a>
+        <a href={t.hero.code.url}>{t.hero.code.text}</a>
+      </div>
+    </div>
+    <picture class="phone">
+      <source srcset={dark.src} media="(prefers-color-scheme: dark)" />
+      <img src={light.src} width={light.width} height={light.height} alt={t.hero.screen} />
+    </picture>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>{t.why.title}</h2>
+      <p class="intro">{t.why.intro}</p>
+      <dl class="points">
+        {t.why.points.map(({ name, detail }) => <div><dt>{name}</dt><dd>{detail}</dd></div>)}
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>{t.get.title}</h2>
+    <dl class="points two">
+      {t.get.points.map(({ name, detail }) => <div><dt>{name}</dt><dd>{detail}</dd></div>)}
+    </dl>
+    <p class="closing">{t.privacyLine} <a href={paths.privacy[language]}>{t.privacy.link}</a>.</p>
+  </section>
+</Base>

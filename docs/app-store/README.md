@@ -6,13 +6,13 @@ The texts and images of the page of Hola Mundo in the App Store go in this folde
 
 ## Addresses
 
-| Field | Address |
-|---|---|
-| Support URL | `https://github.com/Open-Layer/Apps/issues` |
-| Marketing URL | `https://github.com/Open-Layer/Apps` |
-| Privacy Policy URL | `https://github.com/Open-Layer/Apps/blob/main/docs/privacy-policy.md` |
+| Field | Spanish | English |
+|---|---|---|
+| Support URL | `https://open-layer.github.io/Apps/es/support/` | `https://open-layer.github.io/Apps/support/` |
+| Marketing URL | `https://open-layer.github.io/Apps/es/` | `https://open-layer.github.io/Apps/` |
+| Privacy Policy URL | `https://open-layer.github.io/Apps/es/privacy/` | `https://open-layer.github.io/Apps/privacy/` |
 
-The project has no website. The [privacy policy](../privacy-policy.md) is a page of this repository, in English and Spanish.
+They are pages of the [website](../../apps/website/README.md), which GitHub Pages publishes. The website must be online before the app goes to review.
 
 ## Texts
 

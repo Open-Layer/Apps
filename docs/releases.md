@@ -211,12 +211,15 @@ gh variable list --env release -R Open-Layer/Apps
 
 ## Make a signed version
 
-1. In a pull request, change the version with [SemVer](https://semver.org) and add 1 to the build number, in both apps, and move the changes of `CHANGELOG.md` to the new version. The stores do not accept the same build number twice.
+1. In a pull request, change the version with [SemVer](https://semver.org) in the three apps, add 1 to the build number of the ones of Android and iOS, and move the changes of `CHANGELOG.md` to the new version. The stores do not accept the same build number twice.
 
    | App | File | Version | Build number |
    |---|---|---|---|
    | Android | `apps/android/app/build.gradle.kts` | `versionName` | `versionCode` |
    | iOS | `apps/ios/Version.xcconfig` | `MARKETING_VERSION` | `CURRENT_PROJECT_VERSION` |
+   | Web | `apps/web/package.json` | `version` | None |
+
+   Change the version of the web app with `npm version 1.0.1 --no-git-tag-version` in `apps/web`, so that its lock file changes too. GitHub Pages publishes it when the pull request reaches `main`, without this workflow: see [the deployment guide](../deploy/README.md#website-and-web-app).
 
 2. When it is in `main`, start the workflow. This signs both apps and uploads nothing.
 

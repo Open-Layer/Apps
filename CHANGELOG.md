@@ -14,4 +14,6 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - iOS app that shows the same message. CI builds it for the simulator and archives it without signature.
 - Workflow that builds a version of both apps, signs it after a maintainer approves it, and can upload it to the internal testing track of Google Play and to TestFlight. The guide is in `docs/releases.md`.
 - Brand, and texts, images and declarations for Google Play and the App Store. They are in `docs/brand`, `docs/play-store` and `docs/app-store`.
-- Privacy policy of the apps, in `docs/privacy-policy.md`.
+- Web app that shows the same message, with React. A browser can install it.
+- Website in English and Spanish, with the privacy policy of the apps and a page of support.
+- Workflow that publishes the web app and the website with GitHub Pages when they change in `main`.

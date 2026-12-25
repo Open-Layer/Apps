@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import { texts, type Language } from '../i18n';
+import { Content as En } from '../legal/privacy.en.md';
+import { Content as Es } from '../legal/privacy.es.md';
+import { privacy } from '../legal/settings';
+
+interface Props {
+  language: Language;
+}
+
+const { language } = Astro.props;
+const { title, description, effective } = texts[language].privacy;
+const Text = { en: En, es: Es }[language];
+const date = new Date(privacy.effective).toLocaleDateString(language, { dateStyle: 'long', timeZone: 'UTC' });
+---
+
+<Base language={language} page="privacy" title={`${title}, Hola Mundo`} description={description}>
+  <article class="article wrap">
+    <h1>{title}</h1>
+    <p class="muted">{effective} {date}</p>
+    <Text />
+  </article>
+</Base>

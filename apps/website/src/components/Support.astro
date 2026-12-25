@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { texts, type Language } from '../i18n';
+import { Content as En } from '../support/en.md';
+import { Content as Es } from '../support/es.md';
+
+interface Props {
+  language: Language;
+}
+
+const { language } = Astro.props;
+const { title, description } = texts[language].support;
+const Text = { en: En, es: Es }[language];
+---
+
+<Base language={language} page="support" title={`${title}, Hola Mundo`} description={description}>
+  <article class="article wrap">
+    <h1>{title}</h1>
+    <Text />
+  </article>
+</Base>
