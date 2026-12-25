@@ -22,14 +22,19 @@ Store, with a hello world app for Android and iOS.
 - Builds and checks in GitHub Actions.
 - Signed builds, and their upload to the internal testing
   track of Google Play and to TestFlight.
+- A website with the privacy policy, and a web app with
+  the same screen as the other apps. GitHub Pages
+  publishes them.
 - Documentation of the whole process.
 
-Out of scope: any other functionality, network access,
-permissions, stored data, a server, a website and a
-version for tablets.
+Out of scope: any other functionality, permissions,
+stored data, a server and a version for tablets. The apps
+of Android and iOS have no network access, and the web
+app only loads its own files.
 
-See docs/adr/0001-scope-stack-and-layout.md and
-docs/adr/0002-distribution-signing-and-release.md.
+See docs/adr/0001-scope-stack-and-layout.md,
+docs/adr/0002-distribution-signing-and-release.md and
+docs/adr/0003-website-web-app-and-hosting.md.
 
 ## Project-Specific Requirements
 
@@ -93,6 +98,9 @@ The scope, the technology stack and the release process
 are approved and recorded. The two apps and the release
 workflow exist. No version is signed with the real keys
 or in the stores yet.
+
+The website and the web app are approved, and they do
+not exist yet.
 
 The license remains pending.
 
