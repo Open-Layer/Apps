@@ -54,8 +54,13 @@ Kotlin with Jetpack Compose for Android, and Swift with
 SwiftUI for iOS, without libraries other than the ones of
 Android and Apple.
 
-The Android app will be in apps/android, the iOS app in
-apps/ios and the documentation in docs.
+The Android app is in apps/android. The iOS app will be
+in apps/ios, and the documentation is in docs.
+
+Before opening a pull request that changes the Android
+app, run `./gradlew check assembleDebug assembleRelease
+bundleRelease` in apps/android. It needs JDK 17 and the
+Android SDK platform 37.0.
 
 Read docs/adr/README.md before changing code. Record new
 decisions there.
@@ -63,8 +68,8 @@ decisions there.
 ## Current Status
 
 The scope, the technology stack and the release process
-are approved and recorded. The apps and the release
-workflow do not exist yet.
+are approved and recorded. The Android app exists. The
+iOS app and the release workflow do not exist yet.
 
 The license remains pending.
 

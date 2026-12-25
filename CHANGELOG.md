@@ -10,3 +10,4 @@ and this project follows [Semantic Versioning](https://semver.org/).
 ### Added
 
 - Architecture decision records for the scope, the technology stack and the release process.
+- Android app that shows a message, with its checks and builds in CI.

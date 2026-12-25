@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A speech bubble. The three dots are holes, so that the themed icon of Android shows them too. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M40,34H68A10,10 0,0 1,78 44V56A10,10 0,0 1,68 66H54L44,76V66H40A10,10 0,0 1,30 56V44A10,10 0,0 1,40 34ZM41,50a3,3 0,1 0,6 0a3,3 0,1 0,-6 0ZM51,50a3,3 0,1 0,6 0a3,3 0,1 0,-6 0ZM61,50a3,3 0,1 0,6 0a3,3 0,1 0,-6 0Z" />
+</vector>
