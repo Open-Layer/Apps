@@ -1,0 +1,1 @@
+Una app de prueba de Grupo EFE, S.A. Tiene una sola pantalla, con el mensaje "Hola Mundo". Sin cuentas, sin anuncios y sin datos.
