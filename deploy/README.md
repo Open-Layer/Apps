@@ -1,6 +1,6 @@
 # Deployment and Operations
 
-Apps has no server component. Its two apps will go to the internal testing track of Google Play and to TestFlight, as [ADR 0002](../docs/adr/0002-distribution-signing-and-release.md) decided. No release is available yet.
+Apps has no server component. Its two apps go to the internal testing track of Google Play and to TestFlight, as [ADR 0002](../docs/adr/0002-distribution-signing-and-release.md) decided. [Releases](../docs/releases.md) says how to create the keys, sign a version and upload it. No release is available yet.
 
 Before publishing deployment instructions, document and verify:
 

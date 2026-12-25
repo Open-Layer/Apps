@@ -12,3 +12,4 @@ and this project follows [Semantic Versioning](https://semver.org/).
 - Architecture decision records for the scope, the technology stack and the release process.
 - Android app that shows a message, with its checks and builds in CI.
 - iOS app that shows the same message. CI builds it for the simulator and archives it without signature.
+- Workflow that builds a version of both apps, signs it after a maintainer approves it, and can upload it to the internal testing track of Google Play and to TestFlight. The guide is in `docs/releases.md`.

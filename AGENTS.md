@@ -69,8 +69,14 @@ simulator and archive it without signature, and they
 need Xcode 26.3.
 
 Do not add a development team or a signing identity to
-the Xcode project. The release workflow will sign the
-app.
+the Xcode project. The release workflow signs the app.
+
+.github/workflows/release.yml builds, signs and uploads
+the versions, with the scripts of apps/android/scripts
+and apps/ios/scripts. Only a maintainer starts it and
+approves it. If you change a script that signs, run the
+`test-sign-release.sh` of its folder, and keep the job
+`scripts` of CI passing. See docs/releases.md.
 
 Read docs/adr/README.md before changing code. Record new
 decisions there.
@@ -78,8 +84,9 @@ decisions there.
 ## Current Status
 
 The scope, the technology stack and the release process
-are approved and recorded. The two apps exist. The
-release workflow does not exist yet.
+are approved and recorded. The two apps and the release
+workflow exist. No version is signed with the real keys
+or in the stores yet.
 
 The license remains pending.
 

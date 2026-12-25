@@ -2,7 +2,7 @@
 
 Hello world apps for Android and iOS that exercise the complete delivery process, from GitHub Actions to Google Play and the App Store.
 
-> **Status:** both apps build. The release workflow does not exist yet.
+> **Status:** both apps build, and a workflow can sign and upload them. No version is in the stores yet.
 
 ## What it is
 
@@ -43,6 +43,12 @@ xcodebuild build -project HolaMundo.xcodeproj -scheme HolaMundo -destination 'ge
 ```
 
 The project has no development team. To run the app on a real iPhone, choose your team in Xcode and do not commit that change.
+
+## Release
+
+A maintainer starts the [Release workflow](.github/workflows/release.yml) by hand. It builds both apps without any secret. Then, after the team `maintainers` approves the run, it signs them in separate jobs, and it can upload them to the internal testing track of Google Play and to TestFlight.
+
+[docs/releases.md](docs/releases.md) says how to create the keys, configure GitHub and publish a version.
 
 ## Repository
 

@@ -5,6 +5,7 @@ This directory contains project-specific documentation.
 ## Contents
 
 - [Architecture decisions](adr/README.md)
+- [Releases and the signing keys](releases.md)
 - [Deployment and operations](../deploy/README.md)
 - [Agent instructions](../AGENTS.md)
 - [Organization contribution standards](https://github.com/Open-Layer/.github/blob/main/CONTRIBUTING.md)
