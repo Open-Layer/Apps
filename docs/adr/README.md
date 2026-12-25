@@ -40,4 +40,9 @@ Describe benefits, risks, migration implications and limitations.
 Link related ADRs when applicable.
 ```
 
-No architectural decisions have been recorded in this template.
+## Index
+
+| ADR | Decision | Status |
+|---|---|---|
+| [0001](0001-scope-stack-and-layout.md) | Scope, technology stack and repository layout | Accepted |
+| [0002](0002-distribution-signing-and-release.md) | Distribution, signing and release process | Accepted |

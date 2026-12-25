@@ -1,6 +1,6 @@
 # Deployment and Operations
 
-The deployment architecture and supported environments are pending maintainer approval.
+Apps has no server component. Its two apps will go to the internal testing track of Google Play and to TestFlight, as [ADR 0002](../docs/adr/0002-distribution-signing-and-release.md) decided. No release is available yet.
 
 Before publishing deployment instructions, document and verify:
 
