@@ -57,6 +57,9 @@ A maintainer starts the [Release workflow](.github/workflows/release.yml) by han
 | `apps/android/` | The Android app, with Kotlin and Jetpack Compose. |
 | `apps/ios/` | The iOS app, with Swift and SwiftUI. |
 | `docs/` | The [documentation](docs/README.md) and the [architecture decisions](docs/adr/README.md). |
+| `docs/brand/` | The [icon and its colors](docs/brand/README.md). |
+| `docs/play-store/` | The [texts and images for Google Play](docs/play-store/README.md). |
+| `docs/app-store/` | The [texts and images for the App Store](docs/app-store/README.md). |
 
 ## Contributing
 

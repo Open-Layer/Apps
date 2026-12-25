@@ -1,0 +1,1 @@
+A test app of Grupo EFE, S.A. It has a single screen, with the message "Hola Mundo". No accounts, no ads and no data.

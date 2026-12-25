@@ -6,6 +6,10 @@ This directory contains project-specific documentation.
 
 - [Architecture decisions](adr/README.md)
 - [Releases and the signing keys](releases.md)
+- [Brand](brand/README.md)
+- [Google Play](play-store/README.md)
+- [App Store](app-store/README.md)
+- [Privacy policy of the apps](privacy-policy.md)
 - [Deployment and operations](../deploy/README.md)
 - [Agent instructions](../AGENTS.md)
 - [Organization contribution standards](https://github.com/Open-Layer/.github/blob/main/CONTRIBUTING.md)

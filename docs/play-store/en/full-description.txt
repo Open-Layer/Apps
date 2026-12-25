@@ -1,0 +1,21 @@
+Hola Mundo is a test app of Grupo EFE, S.A. It has a single screen, which shows the message "Hola Mundo" ("Hello World" in Spanish).
+
+What it is for
+
+With this app, the team rehearses the complete path of an Android app: building and signing it with GitHub Actions, and publishing it in Google Play. For this reason, it has no other functions.
+
+What it does
+
+• It shows the message "Hola Mundo".
+• It uses the light or the dark theme, the same as your phone.
+
+Your privacy
+
+Hola Mundo asks for no permissions and does not connect to the internet. It has no accounts, no ads and no analytics, and it does not collect or store any data.
+
+It needs Android 10 or later. The code is public.
+
+Code: https://github.com/Open-Layer/Apps
+Privacy policy: https://github.com/Open-Layer/Apps/blob/main/docs/privacy-policy.md
+
+Grupo EFE, S.A. publishes this app.

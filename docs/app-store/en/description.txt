@@ -1,0 +1,20 @@
+Hola Mundo is a test app of Grupo EFE, S.A. It has a single screen, which shows the message "Hola Mundo" ("Hello World" in Spanish).
+
+What it is for
+
+With this app, the team rehearses the complete path of an iPhone app: building and signing it with GitHub Actions, and publishing it with TestFlight and in the App Store. For this reason, it has no other functions.
+
+What it does
+
+• It shows the message "Hola Mundo".
+• It uses the light or the dark mode, the same as your iPhone.
+
+Your privacy
+
+Hola Mundo asks for no permissions and does not connect to the internet. It has no accounts, no ads and no analytics, and it does not collect or store any data.
+
+It needs iOS 17 or later. The code is public.
+
+Code: https://github.com/Open-Layer/Apps
+
+Grupo EFE, S.A. publishes this app.

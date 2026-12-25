@@ -48,10 +48,12 @@ Only once.
 ### Create the app in Play Console
 
 1. In [Play Console](https://play.google.com/console), choose **Create app**.
-2. Write the name "Hola Mundo". Choose the default language, **App** and **Free**, and write a contact email address. If Play Console asks for the package name, it is `net.grupoefe.holamundo`. If it does not, the first build sets it.
+2. Write the name "Hola Mundo". Choose Spanish (Latin America) as the default language, **App** and **Free**, and write a contact email address. If Play Console asks for the package name, it is `net.grupoefe.holamundo`. If it does not, the first build sets it.
 3. Accept the declarations and the terms of Play App Signing, and create the app.
 
 Keep the app signing key that Google creates. The key of this project is only the upload key.
+
+The internal testing track needs nothing else. The texts and images of the page of the store, and the answers for the other forms of Play Console, are in [Google Play](play-store/README.md).
 
 ### Create the service account
 
@@ -89,7 +91,9 @@ The certificate and the profile expire after one year. Repeat these steps, and t
 
 ### Create the app in App Store Connect
 
-In [App Store Connect](https://appstoreconnect.apple.com), open **Apps** and add a new app for iOS. Choose the bundle ID `net.grupoefe.holamundo` and write the SKU `holamundo`. The name has to be different from the ones of all the other apps of the App Store, for example "Hola Mundo Grupo EFE".
+In [App Store Connect](https://appstoreconnect.apple.com), open **Apps** and add a new app for iOS. Choose Spanish (Mexico) as the primary language and the bundle ID `net.grupoefe.holamundo`, and write the SKU `holamundo`. The name has to be different from the ones of all the other apps of the App Store, so it is "Hola Mundo Grupo EFE".
+
+TestFlight needs nothing else for the testers of the team. The texts and images of the page of the store, and the answers for the other forms of App Store Connect, are in [App Store](app-store/README.md).
 
 ### Create the API key
 

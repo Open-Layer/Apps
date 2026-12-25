@@ -83,6 +83,12 @@ approves it. If you change a script that signs, run the
 `test-sign-release.sh` of its folder, and keep the job
 `scripts` of CI passing. See docs/releases.md.
 
+The icon is in docs/brand, and the texts, the images and
+the answers for the stores in docs/play-store and
+docs/app-store. If an app changes what it does or how it
+looks, update them and docs/privacy-policy.md in the same
+pull request.
+
 Read docs/adr/README.md before changing code. Record new
 decisions there.
 

@@ -1,0 +1,21 @@
+Hola Mundo es una app de prueba de Grupo EFE, S.A. Tiene una sola pantalla, que muestra el mensaje "Hola Mundo".
+
+Para qué sirve
+
+Con esta app, el equipo ensaya el camino completo de una app para Android: compilarla y firmarla con GitHub Actions, y publicarla en Google Play. Por eso no tiene más funciones.
+
+Lo que hace
+
+• Muestra el mensaje "Hola Mundo".
+• Usa el tema claro o el oscuro, según el de tu teléfono.
+
+Tu privacidad
+
+Hola Mundo no pide ningún permiso y no se conecta a internet. No tiene cuentas, anuncios ni análisis de uso, y no recoge ni guarda ningún dato.
+
+Necesita Android 10 o posterior. El código es público.
+
+Código: https://github.com/Open-Layer/Apps
+Política de privacidad: https://github.com/Open-Layer/Apps/blob/main/docs/privacy-policy.md
+
+Grupo EFE, S.A. publica esta app.
