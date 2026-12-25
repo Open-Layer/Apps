@@ -27,7 +27,7 @@ It needs this configuration, only once: in GitHub, **Settings > Pages**, the sou
 gh api -X POST repos/Open-Layer/Apps/pages -f build_type=workflow
 ```
 
-GitHub creates the environment `github-pages` with the first publication.
+GitHub creates the environment `github-pages` at that moment, and it only accepts the branch `main`. This repository already has it, since 2026-12-24.
 
 The site has no domain of the project. To use one, set it in **Settings > Pages**, change `site` and `base` in `apps/website/astro.config.mjs` and `base` in `apps/web/vite.config.ts`, and give the new addresses to the stores. A new ADR has to record it first.
 
