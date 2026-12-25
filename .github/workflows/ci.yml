@@ -43,6 +43,9 @@ jobs:
           java-version: "17"
       - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
       - run: ./gradlew --continue ${{ matrix.tasks }}
+      # It uses a key that only exists in this step. The real one is only in release.yml.
+      - if: matrix.name == 'builds'
+        run: scripts/test-sign-release.sh
   ios:
     runs-on: macos-26
     timeout-minutes: 30
@@ -76,4 +79,15 @@ jobs:
           -archivePath build/HolaMundo.xcarchive
           -derivedDataPath build/DerivedData
           CODE_SIGNING_ALLOWED=NO
+      # It uses a certificate that only exists in this step. The real one is only in release.yml.
+      - run: scripts/test-sign-release.sh build/HolaMundo.xcarchive
+  # The scripts that sign and upload only run with the real keys, in release.yml. This finds their mistakes before.
+  scripts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: shellcheck apps/android/scripts/*.sh apps/ios/scripts/*.sh
   # Update reusable workflow pins only after reviewing the corporate changes.
