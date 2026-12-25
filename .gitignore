@@ -29,3 +29,13 @@ captures/
 *.aab
 *.jks
 *.keystore
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcarchive
+*.ipa
+*.mobileprovision
+*.cer
+*.certSigningRequest
+*.p8
